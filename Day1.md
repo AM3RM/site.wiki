@@ -3,3 +3,5 @@
 2. Github Acc
 3. Github repo and start wiki
 4. Never put a space in a file name
+5. Name a new folder "file" on desktop
+6. Name the file index.html
