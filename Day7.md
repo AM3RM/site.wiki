@@ -7,3 +7,4 @@ name=phoenix;//this is a string variable
 age="13";//this is a string also
 pi=3.14 // this is a float, fractional number
 ---
+4. math in javascript follows BEDMAS
